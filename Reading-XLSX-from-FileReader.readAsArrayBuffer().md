@@ -1,4 +1,4 @@
-If you try to read a local file using `FileReader.readAsArrayBuffer()` (https://developer.mozilla.org/en-US/docs/Web/API/FileReader/readAsArrayBuffer) and pass it to `XLSX.read` with option `type:"buffer"`, then you'll receive a JavaScript error: `Unsupported file undefined` (from `readSync`).
+If you try to read a file using `FileReader.readAsArrayBuffer()` (https://developer.mozilla.org/en-US/docs/Web/API/FileReader/readAsArrayBuffer) and pass it to `XLSX.read` with option `type:"buffer"`, then you'll receive a JavaScript error: `Unsupported file undefined` (from `readSync`).
 
 If you pass it to `XLSX.read` with option `type:"binary"`, then you'll receive another JavaScript error: `TypeError: f.charCodeAt is not a function` from `firstbyte()`.
 
