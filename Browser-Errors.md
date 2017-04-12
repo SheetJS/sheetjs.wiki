@@ -14,4 +14,4 @@ Google uses a different base64 encoding.  You need to convert it back with a reg
 XLSX.read(attachment.replace(/_/g, "/").replace(/-/g, "+"), {type:'base64'})
 ```
 
-See #625 for a longer discussion
+See [#625](https://github.com/SheetJS/js-xlsx/issues/625) for a longer discussion.
