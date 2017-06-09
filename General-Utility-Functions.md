@@ -58,6 +58,6 @@ function range_add_cell(range, cell) {
 range_add_cell("A1:C3","B2")
 
 function add_to_sheet(sheet, cell) {
-	sheet['!ref'] = range_add_cell(sheet['!ref'], range);
+	sheet['!ref'] = range_add_cell(sheet['!ref'], cell);
 }
 ```
