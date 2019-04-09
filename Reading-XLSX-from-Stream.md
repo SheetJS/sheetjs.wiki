@@ -4,10 +4,10 @@ If you're trying to read from a Stream object, rather than a file, `XLSX.read()`
 
     var filestream = getExcel().createReadStream(); // a readable stream
     var buffers = [];
-    file.on('data', function(data) {
+    filestream.on('data', function(data) {
         buffers.push(data);
     });
-    file.on('end', function() {
+    filestream.on('end', function() {
         var buffer = Buffer.concat(buffers);
         var workbook = XLSX.read(buffer); // works
     });
