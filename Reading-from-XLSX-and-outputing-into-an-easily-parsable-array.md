@@ -1,3 +1,4 @@
+Limits: this code assumes that the column names are unique
     var fs = require('fs');
     var XLSX = require('xlsx');
     function process_RS(stream/*:ReadStream*/, cb/*:(wb:Workbook)=>void*/)/*:void*/{
