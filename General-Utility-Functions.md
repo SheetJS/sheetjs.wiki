@@ -32,7 +32,7 @@ For the more general case of recalculating the worksheet range:
 
 ```js
 function update_sheet_range(ws) {
-  var range = {s:{r:20000000, c:20000000},e:{r:0,c:0}};
+  var range = {s:{r:Infinity, c:Infinity},e:{r:0,c:0}};
   Object.keys(ws).filter(function(x) { return x.charAt(0) != "!"; }).map(XLSX.utils.decode_cell).forEach(function(x) {
     range.s.c = Math.min(range.s.c, x.c); range.s.r = Math.min(range.s.r, x.r);
     range.e.c = Math.max(range.e.c, x.c); range.e.r = Math.max(range.e.r, x.r);
