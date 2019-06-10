@@ -1,5 +1,4 @@
-`
-var fs = require('fs');
+`var fs = require('fs');
 var XLSX = require('xlsx');
 function process_RS(stream/*:ReadStream*/, cb/*:(wb:Workbook)=>void*/)/*:void*/{
   var buffers = [];
@@ -112,5 +111,4 @@ function ReadExcel(filename, resolve, reject)
 }
 
 module.exports.ReadExcel=ReadExcel;
-module.exports.asyncReadExcel=asyncReadExcel;
-`
+module.exports.asyncReadExcel=asyncReadExcel;`
