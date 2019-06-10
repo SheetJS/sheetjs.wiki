@@ -1,4 +1,4 @@
-Limits: this code assumes that the column names are unique and are the first row of the spreadsheet
+Limits: this code assumes that the column names are unique and is the first row of the spreadsheet
 
     var fs = require('fs');
     var XLSX = require('xlsx');
