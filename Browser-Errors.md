@@ -15,3 +15,9 @@ XLSX.read(attachment.replace(/_/g, "/").replace(/-/g, "+"), {type:'base64'})
 ```
 
 See [#625](https://github.com/SheetJS/js-xlsx/issues/625) for a longer discussion.
+
+## Error: Cannot read property '0' of undefined
+That may happen because `FileReader.readAsText` method used instead of `FileReader.readAsArrayBuffer`. See "Browser drag-and-drop" example there https://github.com/SheetJS/sheetjs#parsing-workbooks for proper approach. See [#1534](https://github.com/SheetJS/sheetjs/issues/1534) for a longer discussion.
+
+## I see broken characters / Parsed text looks wrong / Looks as invalid encoding returned
+See previous answer for "Cannot read property '0' of undefined", may be caused by that.
