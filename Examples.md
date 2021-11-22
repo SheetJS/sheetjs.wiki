@@ -4,5 +4,5 @@
 
 ## Angular2+
  
-- https://github.com/florianschwanz/xlsx-drop-parse-demo 
+- https://github.com/florianschwanz/xlsx-drop-parse-demo [Broken Link]
 - https://github.com/bogdancar/xlsx-json-to-xlsx-demo-Angular2
